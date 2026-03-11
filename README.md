@@ -1,3 +1,3 @@
 # project1
 my first repository
-pushpa
+pushpa(git and github)
